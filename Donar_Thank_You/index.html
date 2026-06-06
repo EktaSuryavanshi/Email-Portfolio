@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You For Your Donation</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:#f4f4f4;
+}
+
+table{
+    border-spacing:0;
+    border-collapse:collapse;
+}
+
+img{
+    display:block;
+    border:0;
+}
+
+@media screen and (max-width:600px){
+
+.container{
+    width:100% !important;
+}
+
+.mobile-padding{
+    padding:24px !important;
+}
+
+.mobile-center{
+    text-align:center !important;
+}
+
+.mobile-full{
+    width:100% !important;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<table width="100%" bgcolor="#f4f4f4" role="presentation">
+
+<tr>
+<td align="center">
+
+<table width="600"
+       class="container"
+       bgcolor="#ffffff"
+       role="presentation"
+       style="max-width:600px;">
+
+<tr>
+<td bgcolor="#2E7D32"
+    align="center"
+    style="padding:40px;">
+
+<h1 style="
+font-family:Arial,sans-serif;
+color:#ffffff;
+margin:0;
+font-size:34px;">
+Thank You!
+</h1>
+
+<p style="
+font-family:Arial,sans-serif;
+color:#ffffff;
+font-size:18px;
+margin-top:10px;">
+Your support keeps knowledge accessible.
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td class="mobile-padding"
+    style="padding:40px;">
+
+<p style="
+font-family:Arial,sans-serif;
+font-size:16px;
+line-height:28px;
+color:#333333;">
+Hello {{FirstName}},
+</p>
+
+<p style="
+font-family:Arial,sans-serif;
+font-size:16px;
+line-height:28px;
+color:#333333;">
+Thank you for your generous contribution of
+<strong>{{DonationAmount}}</strong>.
+Because of supporters like you, we can continue
+providing free access to knowledge around the world.
+</p>
+
+<table width="100%"
+       bgcolor="#F5F7FA"
+       style="margin:30px 0;"
+       role="presentation">
+
+<tr>
+<td style="padding:25px;">
+
+<h3 style="
+font-family:Arial,sans-serif;
+margin-top:0;">
+Donation Summary
+</h3>
+
+<p style="font-family:Arial,sans-serif;">
+Donation Amount: {{DonationAmount}}
+</p>
+
+<p style="font-family:Arial,sans-serif;">
+Donation Date: {{DonationDate}}
+</p>
+
+<p style="font-family:Arial,sans-serif;">
+Transaction ID: {{TransactionId}}
+</p>
+
+</td>
+</tr>
+
+</table>
+
+<h2 style="
+font-family:Arial,sans-serif;
+color:#2E7D32;">
+Your Impact
+</h2>
+
+<p style="
+font-family:Arial,sans-serif;
+line-height:28px;
+color:#555555;">
+Your donation helps fund content creation,
+technology improvements, accessibility initiatives,
+and community-driven educational projects.
+</p>
+
+<table align="center"
+       role="presentation"
+       style="margin-top:30px;">
+
+<tr>
+<td bgcolor="#2E7D32"
+    style="border-radius:4px;">
+
+<a href="https://example.org/impact-report"
+style="
+display:inline-block;
+padding:15px 30px;
+font-family:Arial,sans-serif;
+font-weight:bold;
+color:#ffffff;
+text-decoration:none;">
+View Impact Report
+</a>
+
+</td>
+</tr>
+
+</table>
+
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#eeeeee"
+    style="padding:20px;"
+    align="center">
+
+<p style="
+font-family:Arial,sans-serif;
+font-size:12px;
+color:#666666;">
+Questions? Contact support@example.org
+</p>
+
+</td>
+</tr>
+
+</table>
+
+</td>
+</tr>
+
+</table>
+
+</body>
+</html>
